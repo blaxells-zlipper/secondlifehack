@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "hackathon26",
+    "slug": "hackathon26",
+    "version": "1.0.0",
+    "scheme": [
+      "tecsuprecicla",
+      "com.googleusercontent.apps.454511663977-1v744redmgqstujac4jh7epq9s0hp9v9",
+      "com.googleusercontent.apps.454511663977-oskhdfts1mc06jmtsteql60gecq2d75q"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tecsup.recicla",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.tecsup.recicla",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2a13b9f4-a7d1-42e4-95d6-b89ac058687f"
+      }
+    },
+    "owner": "ko80ko70"
+  }
+}
